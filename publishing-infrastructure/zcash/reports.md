@@ -1,5 +1,7 @@
 ## Monthly Reports and Sustainability Notes
 
+> This is a historical record of the early 2026 alpha. For continuing updates, see the [2026 club reports](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913) and [watchz.cash](/watchz-cash/). The original text follows.
+
 ### Purpose
 
 This page is the rolling operational record for the Zcash PeerTube instance: what changed, what was shipped, what broke (if anything), what it cost, and what comes next.
@@ -10,8 +12,8 @@ This page is the rolling operational record for the Zcash PeerTube instance: wha
 
 Related pages:
 
-* [How we publish](/publishing-infrastructure/zcash/publishing)
-* [Moderation policy](/publishing-infrastructure/zcash/moderation)
+* [How we publish](/publishing-infrastructure/zcash/publishing.html)
+* [Moderation policy](/publishing-infrastructure/zcash/moderation.html)
 * [Project hub](/publishing-infrastructure/zcash/)
 
 ---
@@ -266,5 +268,5 @@ Updates reflect changes in infrastructure, workflow, moderation, and costs.
 For current system state, see:
 
 * [Project hub](/publishing-infrastructure/zcash/)
-* [How we publish](/publishing-infrastructure/zcash/publishing)
-* [Moderation policy](/publishing-infrastructure/zcash/moderation)
+* [How we publish](/publishing-infrastructure/zcash/publishing.html)
+* [Moderation policy](/publishing-infrastructure/zcash/moderation.html)

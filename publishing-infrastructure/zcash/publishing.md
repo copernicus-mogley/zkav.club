@@ -1,5 +1,7 @@
 ## How we publish
 
+> This describes publishing arrangements for the early 2026 alpha, not general access or onboarding today. For the project’s direction, see [watchz.cash](/watchz-cash/). The earlier text is preserved below for reference.
+
 ### Purpose
 
 This page describes how videos move from selection to publication on `watchz.cash` during MVP.
@@ -10,8 +12,8 @@ This page describes how videos move from selection to publication on `watchz.cas
 
 Related pages:
 
-* [Moderation policy](/publishing-infrastructure/zcash/moderation)
-* [Monthly reports](/publishing-infrastructure/zcash/reports)
+* [Moderation policy](/publishing-infrastructure/zcash/moderation.html)
+* [Monthly reports](/publishing-infrastructure/zcash/reports.html)
 * [Project hub](/publishing-infrastructure/zcash/)
 
 ---
@@ -181,4 +183,4 @@ This workflow will evolve as the system grows and real usage informs improvement
 Updates will be reflected in:
 
 * [Project hub](/publishing-infrastructure/zcash/)
-* [Monthly reports](/publishing-infrastructure/zcash/reports)
+* [Monthly reports](/publishing-infrastructure/zcash/reports.html)

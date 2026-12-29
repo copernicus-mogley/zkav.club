@@ -1,45 +1,29 @@
-# Zero-knowledge Audiovisual Club Recording Station: Licensing and Consent 
+## Recording Station — Consent and Licensing
 
-By stepping up to the mic and cameras, you’re giving consent to be recorded and to the simple terms below. No signatures, no forms—just vibes and clarity.
+[Home](/) · [Recording Station](/recording-station/) · [Workshops](/workshops/) · [Archives](/archives/) · [Film Festival](/film-festival/) · [watchz.cash](/watchz-cash/) · [Collaborate](/collaborate/)
 
+Recording Station starts with the people whose experiences we're documenting. We want everyone taking part to understand what's being recorded and to have a say in how it's used.
 
-## What you’re doing
+### Your recording
 
-* You’re sharing your voice/ideas/likeness in a recording we help make together. 
+Participants own their recordings and can take the source material to edit and publish themselves. Before recording, we discuss and document the participants' consent, credit and intended use of the material. The arrangements for a particular recording are agreed with the people involved, including through our consent forms.
 
-* We provide the space, gear, and crew so it looks and sounds great.
+Tell the crew if you want to use a name or pseudonym, review the recording before publication, or discuss restrictions on access or reuse. You can ask us to pause or stop recording. Being recorded does not, by itself, mean agreeing to public release.
 
+### Sharing recordings
 
-## Ownership (simple version)
+We preserve recordings and share them in accordance with the permissions we've agreed. When participants choose an open license, sharing the source material can give others a chance to learn from it, translate it, or create something new with it.
 
-* **You keep the copyright** to what you say/do. 
+Not all recordings or related materials have the same permissions. If you're using material from the [Recording Station Archive](/archives/#recording-station-archive), check the license and attribution information for the individual item. [Creative Commons' licenses](https://creativecommons.org/cc-licenses/) and [attribution guidance](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution) are useful starting points.
 
-* **You give Zk Av Club a non‑exclusive, worldwide, forever license** to edit, publish, share, and archive the recording (including short clips).
+This page describes our practice. It does not replace the consent and licensing arrangements agreed for each recording or change the terms under which earlier recordings were shared.
 
+### Questions about your recording
 
-## Open by default
+If you have questions about a recording, access to the source files, your credits or the permissions you've given, reach out through the people you recorded with or the [club's contact channels](/collaborate/#get-in-touch). Please don't share private consent or contact information in a public thread.
 
-After you consent the original source files go to Internet Archive under [Creative Commons BY‑SA](https://creativecommons.org/licenses/by-sa/4.0/) so the community can learn from and remix the content. 
+[Back to Recording Station](/recording-station/)
 
+---
 
-## Your comforts & choices
-
-* **Review first:** Check your recording before it goes out. 
-
-* **Credit:** We’ll credit your name or pseudonym—your call.  
-
-* **Sensitive topics?** Say so any time. We can edit before archiving, limit distribution, or keep it private. 
-
-* **Change your mind later?** Contact us. We’ll do our best to accommodate reasonable requests. 
-
-
-## By using the Zk Av Club Recording Station, you agree that
-
-* You have the right to share what you’re recording. 
-
-* You consent to being recorded, edited, and published under the terms above.
-
-
-**Questions or preferences?** Follow us and reach out on [𝕏](https://x.com/ZkAv_Club) or [Bluesky](https://zkavclub.bsky.social). 
-
-[zkav.club](https://www.zkav.club/) — don’t just watch.
+[zkav.club](/)

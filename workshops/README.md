@@ -1,95 +1,35 @@
-## Host a Zk Av Club Workshop
+## Zk Av Club Workshops
 
-Workshops are conversations, not presentations, where we learn by doing, together.
+[Home](/) · [Recording Station](/recording-station/) · [Workshops](/workshops/) · [Archives](/archives/) · [Film Festival](/film-festival/) · [watchz.cash](/watchz-cash/) · [Collaborate](/collaborate/)
 
-A good workshop includes real back-and-forth, shared exploration, and useful outcomes such as skills, artifacts, or clear next steps.
+Workshops are where we get together to learn by doing. People share what they know, explore tools and ideas with others, and develop skills they can use in their own communities.
 
-Bring questions. Bring half-finished ideas.
+We work across subjects, languages and levels of experience. A session might explore a privacy tool, a decentralized protocol, a new approach to community archiving or a way of telling a story. A recording and useful accompanying resources let people continue learning after the session.
 
-**On this page:**
+### Explore previous sessions
 
-* [Workshops](#host-a-zk-av-club-workshop)
-* [Why facilitate](#why-facilitate)
-* [What fits](#what-kinds-of-workshops-fit)
-* [How it works](#how-it-works)
-* [Past workshops](#past-workshops-examples)
-* [Apply](#apply-to-facilitate-a-workshop)
+Find recordings in our [Workshops playlist](https://www.youtube.com/playlist?list=PL9eB_cR4oMejU086r0-rFndMzHywu7_np), including these examples:
 
+**Zcash and privacy**
 
-### Why facilitate
+- Zodl ([English](https://www.youtube.com/watch?v=CsjI388pKt0) · [Português](https://www.youtube.com/watch?v=sfl4z9AfOy0))
+- [Start Your Zebra Node (English)](https://www.youtube.com/watch?v=KKIPXNvbjqk)
+- [Signal para todos (Español)](https://youtu.be/mRG4fKLrdLE)
 
-Facilitating a workshop is a way to share practical knowledge, improve your teaching, and meet collaborators. Facilitators receive a Zcash payment.
+**Media and documentation**
 
-### What kinds of workshops fit
+- [Akkadu com OBS — live captioning and translation (Português)](https://www.youtube.com/live/ujv2IWXKOcY), with Zcash Brazil
+- [Community archiving with Omeka S](https://www.youtube.com/watch?v=BUnvkDWQT38)
+- [A Storyteller's Method: Cultural Documentation](https://www.youtube.com/watch?v=YFzAi4Oq_gI)
 
-Workshops can cover many kinds of work: technical topics like tooling or node operation, media production such as recording and livestreaming, community skills like facilitation or governance, or creative experiments and build-with-me sessions.
+Explore [2025 Workshops and Foundry recordings](/workshops/past/) for earlier sessions, including recordings hosted outside YouTube.
 
----
+[Recursos en español](/workshops/ES/) · [Recursos em português](/workshops/PT/)
 
-### How it works
+### Learn and share together
 
-1. [Propose an idea](https://tally.so/r/A7B0MD). Explain what you will teach or explore and what people will walk away with.
-
-2. We review the idea and shape it together. We tighten the scope, clarify outcomes, and design the session for participation.
-
-3. We schedule and promote it so people can show up.
-
-4. We do a quick test session together to check audio, video, and screen sharing.
-
-5. You host it live where your people already are, such as a call, livestream, or community space. Participation matters: questions, exercises, and discussion.
-
-6. The session should be recorded so the knowledge stays useful after the session.
-
-Workshops must be recorded for facilitator payment. If a session cannot be recorded, it does not run as a Zk Av Club Workshop. Recording may be done by the facilitator or with help from the club when possible.
-
-When capacity allows, we may help with recording, restreaming, or simultaneous translation.
+We develop Workshops with people who want to share a practice with others, sometimes with more than one Facilitator. We work with other communities to produce sessions in their own languages. Follow our [public announcements](/#follow-our-work) for upcoming sessions and learn more about [collaborating with the club](/collaborate/).
 
 ---
 
-### Past workshops
-
-➝ [Browse examples](/workshops/past/)
-
-Common themes:
-
-* Editing clinics: open-source tools, clip workflows
-
-* Remote production: livestreaming, restreaming, privacy-first calls, broadcast setups
-
-* Accessibility: live translation, real-time transcription, speech-to-text
-
-* Recording Station practice: field workflow, recaps, lessons learned
-
----
-
-### What to include in your proposal
-
-* Topic and learning outcomes
-
-* Format such as a single session or series, demo, guided exercise, teardown, clinic, or discussion
-
-* Date window and duration
-
-* Language
-
-* Materials or links such as repositories, docs, slides, or examples
-
-* Promotion: share the workshop once with your network
-
----
-
-### How we collaborate
-
-Zk Av Club supports people doing real work. We collaborate openly, give clear credit, and focus on durable public knowledge through recordings and documentation. Workshops are treated as community infrastructure, not content farming.
-
----
-
-### Apply to facilitate a workshop
-
-Have an idea, even a rough one. Send it in and we will help shape it.
-
-➝ [Apply to facilitate](https://tally.so/r/A7B0MD)
-
-➝ [Request a topic](https://tally.so/r/68Na15)
-
-[Back to zkav.club](/) · or [Join the Club](/#join-the-club)
+[zkav.club](/)
