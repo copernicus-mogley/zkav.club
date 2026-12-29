@@ -1,6 +1,8 @@
-# Past Zk Av Club Workshops 
+## 2025 Workshops and Foundry recordings
 
-Workshops are the “spore layer.” They spread. They localize. They grow.
+[Home](/) · [Recording Station](/recording-station/) · [Workshops](/workshops/) · [Archives](/archives/) · [Film Festival](/film-festival/) · [watchz.cash](/watchz-cash/) · [Collaborate](/collaborate/)
+
+A historical list of sessions from our 2025 program, including some recordings hosted on Internet Archive and Free2z. For newer Workshops and other learning resources, visit [Zk Av Club Workshops](/workshops/).
 
 * Dec 18 — Introduction to Kdenlive by Teddy 
 
@@ -81,3 +83,7 @@ Workshops are the “spore layer.” They spread. They localize. They grow.
 * Feb 28 — Remote Event Collaboration + Restreaming (Zk Av Club Foundry)
 
   * Replay: [https://free2z.com/uploadz/public/ZKAV.club/bbb60704-457a-4a4f-9f8c-ec92772d8871_1740763178786.mp4](https://free2z.com/uploadz/public/ZKAV.club/bbb60704-457a-4a4f-9f8c-ec92772d8871_1740763178786.mp4)
+
+---
+
+[zkav.club](/)

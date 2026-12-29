@@ -1,85 +1,37 @@
-## Zk Av Club Recording Station
+## Recording Station
 
-An ad-hoc recording lab that drops into events. Step in, record, and play.
+[Home](/) · [Recording Station](/recording-station/) · [Workshops](/workshops/) · [Archives](/archives/) · [Film Festival](/film-festival/) · [watchz.cash](/watchz-cash/) · [Collaborate](/collaborate/)
 
-You bring the conversation. We handle the mics, framing, and levels.
+Recording Station is our volunteer-run community media lab. We set up a space within an event where people can record their own conversations, try new things and learn from each other.
 
-The content belongs to the creators in it. Nothing goes out without your OK.
+### Make a recording
 
-After approval, the original recording is preserved in the open archive of community recordings.
+Bring a conversation, a question or an idea. You can invite someone to talk with you, ask for help hosting a conversation, or experiment with a different format. The crew helps with the cameras, microphones and recording.
 
-Want a feel for the vibe? Here are edited highlights from Berlin Blockchain Week 2025: [Recording Station sessions](https://youtube.com/playlist?list=PL9eB_cR4oMehZCgFJqCIVPb253lVWnr8d). (Archive source drops coming soon.)
+The people taking part own their recordings. They can take the original material home to edit and publish themselves. We agree together on consent, credits, review and how the material can be shared. Read more about [consent and licensing](/recording-station/licensing/).
 
-The originals are published to Internet Archive under CC BY-SA (share + remix with attribution).
+### After the event
 
-### How it works
+Packing up the gear is only the beginning of another part of the work. We look after original recordings, prepare context and transcripts, and work with contributors on edits and releases. With the participants' consent, original material becomes part of the [Recording Station Archive](/archives/#recording-station-archive), a collection others can explore and build upon.
 
-1. **Step in**: Grab a slot on-site.
+The Zk Av Club Watch Party at the Zcash Friday Lounge is part of our weekly release practice. Find recordings on [YouTube](https://www.youtube.com/@zkav_club) and announcements on our [public channels](/#follow-our-work).
 
-2. **Record**: We handle mics, framing, and levels. If you want help hosting or prompting the conversation, we can do that too.
+### Explore previous activations
 
-3. **Review**: Watch or listen back and approve.
+The way we work has developed through our experiences with communities at events. Follow the conversations and releases in these threads:
 
-4. **Publish**: The recording is added to the public archive.
+- [Berlin Blockchain Week 2025](https://forum.zcashcommunity.com/t/zk-av-club-recording-station-at-berlin-blockchain-week-2025/51333)
+- [Dark Prague 2025](https://forum.zcashcommunity.com/t/zk-av-club-recording-station-at-dark-prague-2025/52249)
+- [Sub0 and Devconnect 2025](https://forum.zcashcommunity.com/t/zk-av-club-recording-station-field-notes-sub0-devconnect-2025/53774)
+- [Berlin Blockchain Week and DWeb Camp 2026](https://forum.zcashcommunity.com/t/berlin-blockchain-week-and-dweb-camp-2026-zk-av-club/55047)
+- [Zcon7](https://forum.zcashcommunity.com/t/zk-av-club-at-zcon7/57807)
 
-### Formats to try
+At Zcon7, our friends from Zcash Brazil helped record conversations and edited and published [one of their own](https://www.youtube.com/watch?v=1vj8yKRWqR0). You can also find the [source recordings already available](https://archive.org/details/@zero-knowledge_audiovisual_club) in the archive.
 
-Any-style conversations • Short-form interviews • Panels
+For more about its origins, see [Recording Stations](https://www.youtube.com/watch?v=Pzo6tK4Yt4w) and the [Samizdat Dezentral feature about the club](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913/48).
 
-Recaps & event reactions • Personal video journals • Experimental pieces
+We plan activations with the communities, volunteers and event organizers involved, taking into account the attention the recordings will need afterward. Learn more about [working together](/collaborate/).
 
-### Recording community memory
+---
 
-Most event coverage is top-down. Recording Station is the opposite: a place where the people in the room document themselves, on their own terms.
-
-It might be a deep-dive conversation, a quick reflection, a hallway riff, a group recap, or something weird.
-
-Once you approve it, we add it to the open archive of community recordings with credits and context so the conversation stays usable years later.
-
-### What’s on the table
-
-🎥 **Gear**
-
-HD cameras, lights, handheld and lav mics, portable mixer/recorder, and field kits for hallway interviews.
-
-👥 **Crew**
-
-We help with setup and recording, and can host if you want. The vibe is low-pressure and inclusive.
-
-🕓 **Sessions**
-
-Walk in and sign up on-site: solo, pairs, roundtables, or live panels.
-
-### Why we do it
-
-* **Self-representation:** People choose to speak for themselves, not through a selection filter.
-
-* **Connection:** A fun space to meet, collaborate, and riff.
-
-* **Memory:** Insightful conversations become community memory, preserved in the open archive instead of disappearing into the hallway.
-
-### Publishing & licensing
-
-* Consent and credits come first. Clear approvals and attribution at every step. (If sensitive content needs alternatives, we’ll agree on it in advance.)
-
-* After that, the original recordings are released to Internet Archive under CC BY-SA.
-
-* [Licensing + consent details](https://zkav.club/recording-station/licensing)
-
-### Get involved
-
-* Step up to the mic with your thoughts, your work, or your wild ideas.
-
-* Want Recording Station at your event? [Drop an event lead](https://tally.so/r/VLJ22E).
-
-* Want to help run a Recording Station? Check the volunteer kit (roles, gear, and how we work on-site): [Recording Station Volunteer Kit](/recording-station/volunteer/).
-
-* Want this at more events? Donate, fund a project, or sponsor an activation. [Support Zk Av Club](/#support-zk-av-club).
-
-### Join the club
-
-Tell a friend. Bring a friend.
-
-Follow us and reach out on [𝕏](https://x.com/ZkAv_Club) or [Bluesky](https://zkavclub.bsky.social).
-
-[Back to zkav.club](/) · or [Join the Club](/#join-the-club)
+[zkav.club](/)

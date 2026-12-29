@@ -1,5 +1,7 @@
 ## Moderation Policy
 
+> This was published for the 2026 invite-only alpha. For the project’s direction, see [watchz.cash](/watchz-cash/). The alpha policy text is preserved below; consult the instance for current reporting arrangements.
+
 ### Purpose
 
 This PeerTube instance exists to provide a privacy-respecting, community-run home for Zcash ecosystem video on `watchz.cash`.
@@ -10,8 +12,8 @@ This PeerTube instance exists to provide a privacy-respecting, community-run hom
 
 Related pages:
 
-* [How we publish](/publishing-infrastructure/zcash/publishing)
-* [Monthly reports](/publishing-infrastructure/zcash/reports)
+* [How we publish](/publishing-infrastructure/zcash/publishing.html)
+* [Monthly reports](/publishing-infrastructure/zcash/reports.html)
 * [Project hub](/publishing-infrastructure/zcash/)
 
 ---
@@ -169,4 +171,4 @@ This policy is a living document and will be updated as the project progresses.
 Updates will be reflected in:
 
 * [Project hub](/publishing-infrastructure/zcash/)
-* [Monthly reports](/publishing-infrastructure/zcash/reports)
+* [Monthly reports](/publishing-infrastructure/zcash/reports.html)

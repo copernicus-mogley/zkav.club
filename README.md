@@ -1,242 +1,64 @@
 ## Zero-knowledge Audiovisual Club
 
-We work with open-source and decentralized tech communities to document themselves without giving up privacy.
+**Do It Yourself doesn't mean Do It Alone.**
 
-Through workshops, event recording, and practical AV documentation, communities create and maintain their own archives.
+Zk Av Club is a community of practice that grew out of the Zcash and DWeb communities. We make media together and help communities document themselves, share knowledge and preserve their histories on their own terms.
 
-People. Stories. Tools.
+<a id="start-here"></a>
 
-### Start here
+### Explore our work
 
-Choose a path.
+#### [Recording Station](/recording-station/)
 
-* [Recording Station](/recording-station/)
-* [Workshops](/workshops/)
-* [Archive Model](/archive-model/)
-* [Publishing Infrastructure](/publishing-infrastructure/)
-* [Opportunities](/opportunities/gigs/)
-* [Join the Club](#join-the-club)
-* [Testimonials](#testimonials)
-* [Partner Communities](#partner-communities)
-* [Additional Reading](#additional-reading)
-* [Support](#support-zk-av-club)
-* [Thanks!](#thanks)
+Our volunteer-run community media lab. People get together at events to record conversations, experiment and learn from one another. The recordings belong to the people who make them.
 
-### Recording Station
+#### [Workshops](/workshops/)
 
-Zk Av Club Recording Station is a simple setup we drop into events so people can record solid audio and video without bringing gear or a production team.
+Learn by doing, together. Explore free and open-source tools, privacy, decentralized technologies, media production, archiving and storytelling through sessions in different languages.
 
-You bring the conversation. We handle the mics, framing, and levels.
+<a id="archive-model"></a>
 
-The content belongs to the creators in it. After approval, the original recording is preserved in the public archive.
+#### [Archives](/archives/)
 
-[Read how it works](/recording-station/) (recording flow, licensing, and consent)
+Find conversations, original recordings and historic Zcon footage. Our shared collections are resources for discovering Zcash, learning and making something new.
 
-### Workshops
+#### [Zcash Film Festival](/film-festival/)
 
-Zk Av Club Workshops are sessions where people learn by doing, together.
+Filmmakers explore the history of Zcash, work with openly licensed footage and make short films that others can build upon.
 
-Bring questions. Bring half-finished ideas — like editing clips with open-source tools or running a privacy-first livestream.
+<a id="publishing-infrastructure"></a>
 
-➝ [Host a workshop](/workshops/)
+#### [watchz.cash](/watchz-cash/)
 
-➝ [Request a workshop](https://tally.so/r/68Na15)
+We're developing a community-run PeerTube instance for Zcash communities around the world to share and discover their videos.
 
-### Archive Model
+<a id="join-the-club"></a>
+<a id="opportunities"></a>
+<a id="partner-communities"></a>
 
-Recordings return to a shared archive, but they need structure to stay useful. Through metadata, context, and storytelling, they become something people can navigate, discover, and build on. 
+### Working together
 
-➝ [See how it works](/archive-model/)
+One collaboration can lead to another. At Zcomm 2026, we worked with Zcash Brazil and Zcash en Español on live translation rebroadcasts. Contributors from Zcash Brazil then shared what they'd learned in a [Workshop in Portuguese](https://www.youtube.com/live/ujv2IWXKOcY).
 
----
-
-### Opportunities
-
-Zk Av Club runs on small networks of people who help recordings survive beyond the event: camera operators, live translation, scribes, editors, workshop facilitators, and livestream technicians.
-
-[Explore all opportunities](/opportunities/gigs/)
-
-
-### Join the Club
-
-Bring a question, a lead, or something you’re not sure is ready yet.
-
-* Stay in the loop: [X](https://x.com/ZkAv_Club), [Bluesky](https://bsky.app/profile/zkavclub.bsky.social), and the [calendar](https://lu.ma/zkav)
-
-* Run or host a workshop: [Start here](/workshops/)
-
-* Help after the event: see [Opportunities](/opportunities/)
-
-* Suggest an activation:
-  [Drop us a line](https://tally.so/r/VLJ22E)
-
-* Direct message: X or Bluesky works fine. Tell us what you're trying to do, and we'll point you to the right next step.
-
----
+[How we collaborate](/collaborate/) · [Where we've come from](/collaborate/#where-weve-come-from)
 
 ### Testimonials
 
-What people we’ve worked with say about the club.
+[Hear from people we've made things with over the years.](/testimonials/)
 
-> Zk Av Club is a throwback to the grassroots ethos of the early days of the crypto revolution. Uncompromising in their community-first approach to audio/visual education and support, Zk Av Club gives a voice to the individuals behind the camera, in the booth, working before, during and after the event to share the news and progress the world needs to know.
->
-> — Alex Bornstein · [Zcash Foundation](https://zfnd.org)
+### Follow our work
 
-> For years, Ryan Taylor and Zk Av Club have provided exceptional live streaming for Bitcoin and cryptocurrency events, ensuring global reach and high-quality broadcasts. Their dedication is unmatched.
->
-> — Thomas Hunt · [Mad Bitcoins](https://x.com/MadBitcoins) · [World Crypto Network](https://www.youtube.com/@Worldcryptonetwork)
+Watch, share and explore what we've made on [YouTube](https://www.youtube.com/@zkav_club) and through our collaborators' channels. Follow us on [Bluesky](https://bsky.app/profile/zkavclub.bsky.social) or [X](https://x.com/ZkAv_Club).
 
-> Ryan and Zk Av Club are great, not just a streaming and media team but also deep community leadership and advocacy. My favorite is seeing Ryan bring AV training sessions to newly formed local groups with minimal equipment, empowering them to improve their own global media abilities and stay included.
->
-> — [Andrew Miller](https://x.com/socrates1024) · [Zcash Foundation](https://zfnd.org)
+<a id="additional-reading"></a>
+<a id="support-zk-av-club"></a>
 
-> have you ever been to cozy virtual meeting space full of people who don't expect you to know it all? this is what Zk Av Club is. join with zero knowledge about video or any kind of media/arts and start learning bit by bit - its a vibe. you might learn there are so many awesome useful open source free tools you never even knew to look for.
->
-> the club is also big on experimenting. each member can use their new knowledge to start creating something they want or join forces with others to collaborate. best part is when you find a chance to be part of some on-location events or workshops with other club members.
->
-> — [@zerodartz](https://x.com/zerodartz)
+Our [2026 reports](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913) document the club's work throughout the year. In 2027, we'd like to extend the resources and practices we've developed to more Zcash communities around the world. Read our [2027 grant proposal](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/681) and [join the discussion](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2027/60342).
 
-<details markdown="1">
-<summary>More testimonials</summary>
+<a id="thanks"></a>
 
- 
-
-> On my journey discovering Zcash, I randomly discovered Adjy Leak, and in conjunction, Zk Av Club. Through the club, I experienced not only my first time connecting with *many* like-minded folks through live streaming, but also a vast archive of knowledge I didn't even know existed! If you like adventure, computer science, and community, I couldn't recommend a better environment to start your journey.
->
-> — [dismad](https://x.com/dismad8) · [ZecHub](https://zechub.wiki/)
-
-> Zk Av Club is a place where you can share and learn just about anything! Zk Av also provides video and audio editing support, some of the best AI image generation prompts you will ever come across, hands-on workshops with new, obscure P2P software - all just a glimpse into what happens over at the club! It has been hugely beneficial to our work over at ZecHub.
->
-> — [@zksquirrel](https://x.com/zksquirrel) · [ZecHub](https://zechub.wiki/)
-
-> Zk Av Club is a source of inspiration for me and for everyone who comes. Seeing the work they do behind the scenes and then the staging in each event or streaming, is definitely a motivation to learn more about everything audiovisual. As a member of the team I can say that every day is an opportunity to learn, grow and contribute from my knowledge as well. Long live the club!
->
-> — [@SoyAuraBrito](https://x.com/SoyAuraBrito)
-
-> The AV Club has been a space for me to connect with technology, open source and content generation geeks like me.
->
-> I like being part of the team because there is freedom of creativity, opinion and action. Although we all work for the same purpose (teaching and spreading privacy and free technologies), we can all have our style with freedom.
->
-> — [Roosevelt Gordones](https://x.com/gordonesTV) · [gordonesTV](https://gordonestv.com/)
-
-> I worked with Zk AV Club in Berlin to produce my talk for ZConV. They ran the entire virtual event with a lean team, and made it very engaging and interactive. I appreciate their deep knowledge of the privacy space and their contributions to events in the community, and hope to work with them on many projects to come.
->
-> — [@therealyingtong](https://github.com/therealyingtong)
-
-> Ryan is a pro. His production work is top shelf as evidenced by his work on Zcons through the years, and his commitment to providing engaging and informative content. With Zk Av Club he continues his dedication and professionalism while also widening the tent to welcome and include new voices from all around the world and across industries. His professionalism, empathy and deep interest in the topics and people he’s engaged with shines above all.
->
-> — [Josh Swihart](https://x.com/jswihart) · [Zodl](https://zodl.com)
-
-> Zk Av Club is a remarkable initiative born from the passion of Zcash community members worldwide. It has created an inclusive environment where individuals can learn from one another and explore audiovisual tools aimed at enhancing Zcash awareness. I am continually impressed by the members' unwavering support for each other, regardless of their experience level—whether newcomers or seasoned AV experts. The diversity of backgrounds and languages is celebrated, fostering a rich communal spirit.
->
-> — Danika Delano · [Zcash Foundation](https://zfnd.org)
-
-</details>
+Thank you to everyone who makes this work possible, including the communities, creators, event organizers, free and open-source software developers and [Zcash Community Grants](https://zcashcommunitygrants.org/) for its support in 2025 and 2026. Learn more about [supporting the work](/collaborate/#support-the-work).
 
 ---
 
-### Partner Communities
-
-We collaborate with peer communities around the world.
-
-Partners are communities we’ve recorded with, trained, supported with publishing infrastructure, or otherwise worked alongside.
-
-To reach us, use the links in [Join the Club](#join-the-club) (X, Bluesky, or the calendar).
-
-* [ZecHub](/partners/zechub.md) — The community-powered Zcash education hub
-
-Add your community (PR welcome). — [create a PR](https://github.com/copernicus-mogley/zkav.club/)
-
---- 
-
-### Additional Reading
-
-* [And, the archive emerges from practice.](https://troublefront.com/blog/and-the-archive-emerges-from-practice-495d2643/) (2026 Mar 21): What an archive becomes is defined by how material is created and handled over time.
-
-* [Free & Open-Source Media: Stewarding a Community-Owned Archive](https://troublefront.com/blog/free-open-source-media-stewarding-a-community-owned-archive/) (2026 Feb 27): On maintenance, reuse, and what it actually means to create open media.
-
-* [Zk Av Club is not an online community.](https://troublefront.com/blog/zk-av-club-is-not-an-online-community/) (2025 Sept 26): What “community” means here, and why we don’t try to be a permanent online hangout.
-
-* [Zk Av Club is not a production company.](https://troublefront.com/blog/introducing-zk-av-club/) (2025 Mar 3): What we are (and aren’t): training, documentation, and support for people doing the work.
-
-* [Original forum thread](https://forum.zcashcommunity.com/t/the-zero-knowledge-audiovisual-club/43733) (2023 Jan 12): The original thread: early context, goals, and a running history.
-
-* [The Art of Sharing](https://github.com/adjyleak/adjyleak.video/blob/master/_posts/2015-06-16-the-art-of-sharing.md) (2015 Jun 16): Why we share this way: livestreams, P2P, and the ethics of distribution.
-
-* About the founder: [Ryan Taylor](https://troublefront.com/blog/endtroducing/) (aka [Adjy Leak](https://youtube.com/adjyleak)).
-
----
-
-### Support Zk Av Club
-
-If you want more free and open-source media that isn’t controlled by big platforms, here’s how to back us.
-
-We work across ecosystems (Zcash, Ethereum, Polkadot, Filecoin). No donor tracking.
-
-If you’d like to pitch in, pick a chain you already use and copy an address below.
-
-**Most used:**
-
-[**Zcash**](https://z.cash) (shielded preferred)
-
-<img src="assets/qr/zkav_donate_zcash_qr.png" alt="Zcash donation QR" width="180" />
-
-```
-u1dexkdd40ulkhthmuxv4tlnrzyxfd7zt2gh27myamg09tzjgurf9mqvgtlfe8vxg7ghjrsucu4ghm5kqc4ngwqd6k35tkf7j84a59m5u6tlyc73x07ckwtdqv475t9q3w58073d9xt55ppw4945jnudghuqjmyf4rh263srrmmvy2kwpy
-```
-
-[**Ethereum**](https://ethereum.org) (gm friendly)
-
-<img src="assets/qr/zkav_donate_ethereum_qr.png" alt="Ethereum donation QR" width="180" />
-
-```
-0x766Af9486D3b266eC97E2fFdC2880Bc44c702Df7
-```
-
-[**Bitcoin**](https://en.wikipedia.org/wiki/Bitcoin) (old reliable)
-
-<img src="assets/qr/zkav_donate_bitcoin_qr.png" alt="Bitcoin donation QR" width="180" />
-
-```
-bc1qdrynrr63c3x8vw7809yjeujg7waq09z9e9m7pv
-```
-
-**More options:**
-
-[**Polkadot**](https://polkadot.com/)
-
-```
-13bC34oT8iyD4VGT7suPB5ec22dvRoQG5m3GdwZWUFrfg7aa
-```
-
-[**Filecoin**](https://www.filecoin.io/)
-
-```
-f1b2cupst4qnxyhcnpvizn4pcbb7id7juearbxsrq
-```
-
-[**Monero**](https://www.getmonero.org/)
-
-```
-48Yg7xLxLzH8jnyPRje7ZXbziE9YqXE3zhXYAHt1sHSvGRDGHjDqoDMN6hH2oCvbxTZiaApTXex19i5qGMzb8ZM99ZJE4MM
-```
-
----
-
-### Thanks!
-
-Zk Av Club runs because many people contribute time, knowledge, space, and trust.
-
-Special thanks to [Zcash Community Grants](https://zcashcommunitygrants.org/) for supporting Zk Av Club in 2026. Read the [proposal and discussion thread](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913).
-
-Thanks also to the event organizers, facilitators, creators, and community members who make the recordings possible.
-
-Zk Av Club is built almost entirely on free and open-source tools and public infrastructure. Thanks to the developers and maintainers who make that possible.
-
----
-
-Built in the open.
-
-Source lives on GitHub · [suggest an edit / open a PR](https://github.com/copernicus-mogley/zkav.club/)
-
-[Back to top ↑](#zero-knowledge-audiovisual-club)
+[Website source](https://github.com/copernicus-mogley/zkav.club/)

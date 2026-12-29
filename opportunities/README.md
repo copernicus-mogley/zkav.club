@@ -1,19 +1,7 @@
 ## Opportunities
 
-Zk Av Club runs on small networks of people who help recordings survive and remain usable long after the event.
+<a id="paid-gigs"></a>
 
-There are several ways to participate in Zk Av Club.
+We’ve developed new ways of organizing contributor work through the Community Pool. We’re not accepting general applications for gigs at present.
 
----
-
-### Paid gigs
-
-Join a skill network for workshops, transcription, event production, post‑production, and more. 
-
-Work appears around events and funding. When something fits your skills, we’ll reach out with the scope and pay.
-
-[Explore gigs](/opportunities/gigs/)
-
----
-
-[Back to zkav.club](/) · or [Join the Club](/#join-the-club)
+[Learn about the Community Pool](/collaborate/#community-pool) · [Earlier version](https://github.com/copernicus-mogley/zkav.club/blob/ee44f13b073ddb70c7c4e1589a50a8cb3f1275fc/opportunities/README.md) · [zkav.club](/)
