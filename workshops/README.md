@@ -24,8 +24,6 @@ Find recordings in our [Workshops playlist](https://www.youtube.com/playlist?lis
 
 Explore [2025 Workshops and Foundry recordings](/workshops/past/) for earlier sessions, including recordings hosted outside YouTube.
 
-[Recursos en español](/workshops/ES/) · [Recursos em português](/workshops/PT/)
-
 ### Learn and share together
 
 We develop Workshops with people who want to share a practice with others, sometimes with more than one Facilitator. We work with other communities to produce sessions in their own languages. Follow our [public announcements](/#follow-our-work) for upcoming sessions and learn more about [collaborating with the club](/collaborate/).

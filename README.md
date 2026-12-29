@@ -4,8 +4,6 @@
 
 Zk Av Club is a community of practice that grew out of the Zcash and DWeb communities. We make media together and help communities document themselves, share knowledge and preserve their histories on their own terms.
 
-[Español](/ES/) · [Deutsch](/DE/)
-
 <a id="start-here"></a>
 
 ### Explore our work
